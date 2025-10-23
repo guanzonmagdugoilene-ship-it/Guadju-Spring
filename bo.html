@@ -1,0 +1,117 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Guadju Spring Resort — Barangay Santiago, Gingoog City</title>
+  <style>
+    :root {
+      --brand: #0b6b5a;
+      --accent: #e76f51;
+      --muted: #6b6b6b;
+      --bg: #f7faf7;
+      --card: #ffffff;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    * { box-sizing: border-box }
+    body { margin: 0; background: var(--bg); color: #222 }
+    header { background: linear-gradient(180deg, #dff3ec 0%, #d0e9e0 60%); padding: 28px 20px; text-align: center; position: relative }
+    .logo { font-size: 28px; font-weight: 700; color: var(--brand) }
+    .tag { font-family: 'Brush Script MT', cursive; color: var(--accent); font-size: 28px; display: block }
+    .hero { max-width: 1100px; margin: 16px auto; padding: 20px; display: flex; gap: 20px; align-items: center }
+    .hero-left { flex: 1 }
+    .hero-right { flex: 1; text-align: center }
+    .hero img { max-width: 100%; border-radius: 12px; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12) }
+    .btn { display: inline-block; padding: 10px 18px; border-radius: 8px; background: var(--brand); color: #fff; text-decoration: none }
+    main { max-width: 1100px; margin: 18px auto; padding: 0 18px }
+    .grid { display: grid; grid-template-columns: 1fr 320px; gap: 20px }
+    .card { background: var(--card); border-radius: 12px; padding: 16px; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06) }
+    h2 { margin-top: 0 }
+    ul.facilities { list-style: none; padding: 0; margin: 8px 0 }
+    ul.facilities li { padding: 6px 0; border-bottom: 1px dashed #eee }
+    .map { height: 220px; border-radius: 8px; overflow: hidden }
+    footer { max-width: 1100px; margin: 22px auto; padding: 18px; text-align: center; color: var(--muted) }
+    .gallery { display: flex; gap: 8px; flex-wrap: wrap }
+    .gallery img { width: calc(50% - 8px); border-radius: 8px }
+    @media(max-width:880px) { .grid { grid-template-columns: 1fr } .hero { flex-direction: column } .gallery img { width: 100% } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">GUADJU</div>
+    <div class="tag">Spring Resort</div>
+    <div style="margin-top:8px;color:var(--muted)">To God be all the Glory</div>
+  </header>  <section class="hero">
+    <div class="hero-left">
+      <div class="card">
+        <h1>Guadju Spring Resort</h1>
+        <p style="color:var(--muted)">A peaceful natural getaway tucked in Barangay Santiago, Gingoog City. Fresh springs, picnic areas, and picturesque gardens for families and events.</p>
+        <p><strong>Address:</strong> Barangay Santiago, Gingoog City, Misamis Oriental, Philippines</p>
+        <a class="btn" href="#booking">Book a Visit</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <img src="guadju-entrance.jpg" alt="Entrance of Guadju Spring Resort" />
+    </div>
+  </section>  <main>
+    <div class="grid">
+      <div>
+        <div class="card">
+          <h2>About</h2>
+          <p>Guadju Spring Resort offers natural spring pools, shaded picnic spots, simple cottages, and garden views. It's ideal for family day trips, small events, or a quiet weekend away from the city.</p>
+          <h3>Facilities</h3>
+          <ul class="facilities">
+            <li>Fresh spring pools (swimming)</li>
+            <li>Picnic and barbecue areas</li>
+            <li>Event cottage / function area</li>
+            <li>Restrooms and changing rooms</li>
+            <li>Parking area</li>
+          </ul>
+        </div><div class="card" style="margin-top:14px">
+      <h2>Gallery</h2>
+      <div class="gallery">
+        <img src="guadju-photo1.jpg" alt="Spring pool area at Guadju" />
+        <img src="guadju-photo2.jpg" alt="Picnic cottages of Guadju Spring Resort" />
+        <img src="guadju-photo3.jpg" alt="Beautiful nature view in Guadju Resort" />
+        <img src="guadju-photo4.jpg" alt="Visitors enjoying the fresh spring water" />
+      </div>
+    </div>
+  </div>
+
+  <aside>
+    <div class="card">
+     <div class="map card" style="margin-top:8px;">
+  <iframe
+    width="100%" height="220"
+    style="border:0; border-radius:8px;"
+    loading="lazy"
+    allowfullscreen
+    referrerpolicy="no-referrer-when-downgrade"
+    src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d4952.000000000000!2d125.1110!3d8.7420!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zOC43NDIwLCAxMjUuMTExMA!5e0!3m2!1sen!2sph!4v169#######">
+  </iframe>
+</div>
+    </div>
+
+    <div class="card" style="margin-top:14px">
+      <h2 id="booking">Booking & Contact</h2>
+      <p style="color:var(--muted)">Call or message to reserve a cottage or schedule an event.</p>
+      <p><strong>Phone:</strong> +63 912 345 6789</p>
+      <p><strong>Email:</strong> info@guadjuspringresort.ph</p>
+
+      <form onsubmit="alert('This is a demo form — replace with a real form endpoint.'); return false;">
+        <div style="margin-bottom:8px"><label>Name<br><input required style="width:100%;padding:8px;border-radius:6px;border:1px solid #e8e8e8"></label></div>
+        <div style="margin-bottom:8px"><label>Email or Mobile<br><input required style="width:100%;padding:8px;border-radius:6px;border:1px solid #e8e8e8"></label></div>
+        <div style="margin-bottom:8px"><label>Visit date<br><input type="date" style="width:100%;padding:8px;border-radius:6px;border:1px solid #e8e8e8"></label></div>
+        <button class="btn" type="submit">Send request</button>
+      </form>
+    </div>
+  </aside>
+</div>
+
+  </main>  <footer>
+    &copy; <span id="year"></span> Guadju Spring Resort — Barangay Santiago, Gingoog City. All rights reserved.
+  </footer>  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script></body>
+</html>
